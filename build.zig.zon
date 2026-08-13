@@ -1,0 +1,17 @@
+.{
+    .name = .lua,
+    .version = "5.5.1",
+    .fingerprint = 0xd671372bee3a6adb,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .upstream = .{
+            .url = "https://github.com/lua/lua/archive/refs/tags/v5.5.1.tar.gz",
+            .hash = "N-V-__8AALSzGwASHwzr2PG7S5j3bYD1IYbqfREL29ThiScN",
+        },
+    },
+    .paths = .{
+        "src",
+        "build.zig",
+        "build.zig.zon",
+    },
+}
